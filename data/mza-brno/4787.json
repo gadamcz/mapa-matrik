@@ -37,7 +37,7 @@
    "scan": 179,
    "type": "N",
    "year": 1702,
-   "months": "III–IV",
+   "months": "I–III",
    "by": "gadamcz"
   },
   {
@@ -619,7 +619,8 @@
    "scan": 273,
    "type": "N",
    "year": 1716,
-   "months": "XI–XII",
+   "year_to": 1717,
+   "months": "XI–I",
    "by": "gadamcz"
   },
   {

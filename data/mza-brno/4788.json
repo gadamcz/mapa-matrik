@@ -144,8 +144,9 @@
   {
    "scan": 134,
    "type": "N",
-   "year": 1735,
-   "months": "I",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XII–I",
    "page": "266–267",
    "by": "gadamcz"
   },
@@ -153,7 +154,7 @@
    "scan": 135,
    "type": "N",
    "year": 1735,
-   "months": "I–II",
+   "months": "I–III",
    "page": "268–269",
    "by": "gadamcz"
   },
