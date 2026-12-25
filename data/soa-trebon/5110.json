@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5110",
+ "url": "https://digi.ceskearchivy.cz/5110",
+ "signature": "Lašovice 15",
+ "parish": "Lašovice",
+ "records": {
+  "Z": "1816–1844"
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "X–IX",
+   "page": "91",
+   "place": "Zahořany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1821,
+   "months": "X–XII",
+   "page": "92",
+   "place": "Zahořany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1822,
+   "months": "I–VII",
+   "page": "93",
+   "place": "Zahořany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1824,
+   "months": "VII–XI",
+   "page": "94",
+   "place": "Zahořany",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

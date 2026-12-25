@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96a1ba-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96a1ba-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 33",
+ "parish": "Tovačov",
+ "records": {
+  "Z": "1784–1835",
+  "iZ": "1784–1835"
+ },
+ "points": [
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1831,
+   "months": "XI",
+   "page": "206",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1832,
+   "months": "III–V",
+   "page": "209",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

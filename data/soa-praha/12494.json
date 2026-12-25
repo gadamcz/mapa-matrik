@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12494",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12494",
+ "signature": "Starý Rožmitál 16",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1846–1859"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1858,
+   "months": "II–IX",
+   "page": "357",
+   "place": "Sedlice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1859,
+   "months": "III–VII",
+   "page": "432",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1847,
+   "months": "I–VII",
+   "page": "437",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1854,
+   "year_to": 1855,
+   "months": "VIII–V",
+   "page": "451",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1855,
+   "year_to": 1856,
+   "months": "VIII–IV",
+   "page": "453",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1856,
+   "months": "IV–X",
+   "page": "454",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "XI–IX",
+   "page": "455",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1857,
+   "year_to": 1858,
+   "months": "IX–II",
+   "page": "456",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1858,
+   "months": "II–X",
+   "page": "457",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1858,
+   "year_to": 1859,
+   "months": "X–III",
+   "page": "458",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

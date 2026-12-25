@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5735",
+ "url": "https://digi.ceskearchivy.cz/5735",
+ "signature": "Nadějkov 2",
+ "parish": "Nadějkov",
+ "records": {
+  "N": "1749–1784",
+  "O": "1749–1784",
+  "Z": "1749–1784"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "II–XI",
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "X–XI",
+   "page": "14–15",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "IV–IX",
+   "page": "16–17",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1772,
+   "months": "XI–V",
+   "page": "18–19",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "VII–II",
+   "page": "20–21",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XII–V",
+   "page": "14–15",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

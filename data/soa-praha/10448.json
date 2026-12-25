@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10448",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10448",
+ "signature": "Obděnice (Hněvanice)",
+ "parish": "Obděnice",
+ "places": [
+  "Hněvanice"
+ ],
+ "records": {
+  "N": "1785–1864"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1806,
+   "months": "II–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1807,
+   "months": "II–IX",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

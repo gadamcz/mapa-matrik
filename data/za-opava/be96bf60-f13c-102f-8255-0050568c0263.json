@@ -11,12 +11,52 @@
  },
  "points": [
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1823,
+   "months": "VII–VIII",
+   "page": "fol. 90",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1823,
+   "months": "VIII–X",
+   "page": "fol. 91",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1824,
+   "months": "IX–XI",
+   "page": "100",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1824,
+   "months": "XI–XII",
+   "page": "101",
+   "by": "gadamcz"
+  },
+  {
    "scan": 140,
    "type": "N",
    "year": 1828,
    "year_to": 1829,
    "months": "XII–I",
    "page": "138",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1829,
+   "months": "I–III",
+   "page": "139",
    "by": "gadamcz"
   },
   {
@@ -39,6 +79,105 @@
    "year": 1832,
    "months": "I",
    "page": "158",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1832,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1832,
+   "months": "V–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1832,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1832,
+   "months": "XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1832,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1833,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1833,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1833,
+   "months": "VI–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1833,
+   "months": "VIII–X",
+   "page": "171",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1833,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1833,
+   "months": "XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1834,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1834,
+   "months": "VI–VII",
    "by": "gadamcz"
   },
   {

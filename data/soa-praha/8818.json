@@ -47,6 +47,14 @@
    "by": "gadamcz"
   },
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1721,
+   "months": "I–X",
+   "page": "58–59",
+   "by": "gadamcz"
+  },
+  {
    "scan": 180,
    "type": "O",
    "year": 1759,
@@ -374,6 +382,14 @@
    "year": 1770,
    "months": "X",
    "by": "ochaloup"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1770,
+   "months": "X",
+   "page": "454–455",
+   "by": "gadamcz"
   },
   {
    "scan": 231,
@@ -705,6 +721,30 @@
    "by": "gadamcz"
   },
   {
+   "scan": 277,
+   "type": "O",
+   "year": 1782,
+   "months": "I–II",
+   "page": "548–549",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1782,
+   "months": "II–VI",
+   "page": "550–551",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 279,
+   "type": "O",
+   "year": 1782,
+   "months": "VI–XI",
+   "page": "552–553",
+   "by": "gadamcz"
+  },
+  {
    "scan": 280,
    "type": "O",
    "year": 1782,
@@ -714,12 +754,28 @@
    "by": "gadamcz"
   },
   {
+   "scan": 281,
+   "type": "O",
+   "year": 1783,
+   "months": "V–XI",
+   "page": "556–557",
+   "by": "gadamcz"
+  },
+  {
    "scan": 282,
    "type": "O",
    "year": 1783,
    "year_to": 1784,
    "months": "XI–V",
    "page": "558–559",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1784,
+   "months": "V–XI",
+   "page": "560–561",
    "by": "gadamcz"
   },
   {

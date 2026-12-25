@@ -1,0 +1,283 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kdyne-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/kdyne-03",
+ "signature": "Kdyně 03",
+ "parish": "Kdyně",
+ "places": [
+  "Branišov",
+  "Brnířov",
+  "Dobříkov",
+  "Hluboká",
+  "Kdyně",
+  "Kout na Šumavě",
+  "Nová Ves",
+  "Prapořiště",
+  "Starec"
+ ],
+ "records": {
+  "N": "1717–1744",
+  "O": "1717–1744",
+  "Z": "1717–1744"
+ },
+ "scans": 312,
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1724,
+   "months": "V–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1724,
+   "months": "VIII–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "XII–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1725,
+   "months": "III–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1725,
+   "months": "VI–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "X–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1726,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1726,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1726,
+   "months": "IV–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1726,
+   "months": "VIII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1726,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "XII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1727,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1727,
+   "months": "IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1727,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1727,
+   "months": "VII–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "XII–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1728,
+   "months": "III–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1728,
+   "months": "VI–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1728,
+   "months": "VIII–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1729,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1729,
+   "months": "IV–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1729,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1729,
+   "months": "IX–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "X–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1730,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1730,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1730,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1730,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1744,
+   "months": "III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1744,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1744,
+   "months": "IV–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1744,
+   "months": "VI–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1744,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8771",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8771",
+ "signature": "Mladá Boleslav 77",
+ "parish": "Mladá Boleslav",
+ "records": {
+  "O": "1901–1908"
+ },
+ "points": [
+  {
+   "scan": 220,
+   "type": "iO",
+   "letters": "Š",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 225,
+   "type": "iO",
+   "letters": "Z",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

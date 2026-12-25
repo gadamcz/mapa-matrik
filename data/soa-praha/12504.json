@@ -15,11 +15,35 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1736,
+   "months": "X–XI",
+   "page": "6–7",
+   "by": "gadamcz"
+  },
+  {
    "scan": 51,
    "type": "O",
    "year": 1752,
    "months": "X",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1758,
+   "months": "VII–X",
+   "page": "136–137",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1767,
+   "months": "XI",
+   "page": "198–199",
+   "by": "gadamcz"
   },
   {
    "scan": 103,
@@ -53,6 +77,14 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 130,
+   "type": "O",
+   "year": 1775,
+   "months": "I–IX",
+   "page": "256–257",
+   "by": "gadamcz"
+  },
+  {
    "scan": 131,
    "type": "O",
    "year": 1775,
@@ -74,6 +106,14 @@
    "year": 1776,
    "months": "VIII–X",
    "page": "264–265",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1776,
+   "months": "X",
+   "page": "266–267",
    "by": "gadamcz"
   },
   {
@@ -107,6 +147,14 @@
    "year": 1777,
    "months": "VI–X",
    "page": "274–275",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1777,
+   "months": "X",
+   "page": "276–277",
    "by": "gadamcz"
   },
   {
@@ -152,6 +200,15 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 145,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XI–I",
+   "page": "286–287",
+   "by": "gadamcz"
+  },
+  {
    "scan": 146,
    "type": "O",
    "year": 1779,
@@ -160,11 +217,27 @@
    "by": "gadamcz"
   },
   {
+   "scan": 147,
+   "type": "O",
+   "year": 1779,
+   "months": "X",
+   "page": "290–291",
+   "by": "gadamcz"
+  },
+  {
    "scan": 148,
    "type": "O",
    "year": 1779,
    "months": "X–XI",
    "page": "292–293",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "page": "294–295",
    "by": "gadamcz"
   },
   {

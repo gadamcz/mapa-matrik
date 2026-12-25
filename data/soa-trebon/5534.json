@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 100,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1673,
+   "months": "XII–I",
+   "by": "gadamcz"
+  },
+  {
    "scan": 246,
    "type": "N",
    "year": 1689,
@@ -21,11 +29,68 @@
    "type": "N",
    "year": 1691,
    "by": "schranka"
+  },
+  {
+   "scan": 315,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "IX–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 322,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "XI–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 323,
+   "type": "O",
+   "year": 1686,
+   "months": "II–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1686,
+   "months": "IX–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 326,
+   "type": "O",
+   "year": 1687,
+   "year_to": 1688,
+   "months": "X–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 327,
+   "type": "O",
+   "year": 1688,
+   "months": "II–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 328,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "months": "XI–II",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
    "date": "2026-12-25"
   }
  ]

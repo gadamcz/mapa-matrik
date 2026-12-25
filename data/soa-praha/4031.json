@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4031",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4031",
+ "signature": "Bezno 08",
+ "parish": "Bezno",
+ "records": {
+  "O": "1784–1801"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1791,
+   "place": "Němyslovice",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

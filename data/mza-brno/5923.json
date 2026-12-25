@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5923",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5923",
+ "signature": "9504",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "N": "1799–1803",
+  "iN": "1799–1803"
+ },
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1802,
+   "page": "fol. 114",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -19,12 +19,28 @@
    "by": "gadamcz"
   },
   {
+   "scan": 39,
+   "type": "O",
+   "year": 1799,
+   "months": "VII–XI",
+   "page": "fol. 39",
+   "by": "gadamcz"
+  },
+  {
    "scan": 41,
    "type": "O",
    "year": 1800,
    "year_to": 1801,
    "months": "XI–VIII",
    "page": "fol. 41",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1801,
+   "months": "VIII–X",
+   "page": "fol. 42",
    "by": "gadamcz"
   },
   {
@@ -40,6 +56,14 @@
    "type": "O",
    "year": 1822,
    "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1822,
+   "months": "X–XI",
+   "page": "fol. 84",
+   "by": "gadamcz"
   }
  ],
  "sources": [

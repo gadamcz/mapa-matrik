@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5098",
+ "url": "https://digi.ceskearchivy.cz/5098",
+ "signature": "Lašovice 3",
+ "parish": "Lašovice",
+ "records": {
+  "N": "1784–1806"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1785,
+   "page": "108",
+   "place": "Zahořany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1787,
+   "page": "111",
+   "place": "Zahořany",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

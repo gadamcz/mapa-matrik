@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "10154",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/10154",
+ "signature": "9570",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "Z": "1895–1900"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1897,
+   "months": "VII",
+   "page": "fol. 148",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

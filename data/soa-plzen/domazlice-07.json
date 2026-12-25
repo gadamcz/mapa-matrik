@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-07",
+ "signature": "Domažlice 07",
+ "parish": "Domažlice",
+ "records": {
+  "N": "1771–1784"
+ },
+ "scans": 296,
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1771,
+   "year_to": 1774,
+   "place": "Babylon",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "IX–V",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "VII–XII",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1777,
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1777,
+   "year_to": 1779,
+   "months": "XII–III",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "III–VIII",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "VIII–VIII",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "IX–IX",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1783,
+   "months": "I–XI",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "II–II",
+   "place": "Petrovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "IV–IV",
+   "place": "Petrovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "V–VIII",
+   "place": "Petrovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1781,
+   "months": "IX–II",
+   "place": "Petrovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "II–V",
+   "page": "335–336",
+   "place": "Petrovice",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

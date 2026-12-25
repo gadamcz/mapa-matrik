@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "44cb7922-3349-49b9-84fc-db5d4f1239a1",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/44cb7922-3349-49b9-84fc-db5d4f1239a1",
+ "signature": "5286",
+ "parish": "Všeň",
+ "records": {
+  "N": "1710–1784"
+ },
+ "scans": 383,
+ "points": [
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1745,
+   "months": "II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 347,
+   "type": "N",
+   "year": 1776,
+   "months": "IV–VIII",
+   "page": "660–661",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12491",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12491",
+ "signature": "Starý Rožmitál 19",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "O": "1844–1874"
+ },
+ "points": [
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1862,
+   "months": "II–X",
+   "page": "106",
+   "place": "Bezděkov",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1865,
+   "months": "I–XI",
+   "page": "107",
+   "place": "Bezděkov",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "V–I",
+   "page": "124",
+   "place": "Buková",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1863,
+   "months": "I–XI",
+   "page": "fol. 125",
+   "place": "Buková",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "XI–VIII",
+   "page": "fol. 126",
+   "place": "Buková",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1864,
+   "year_to": 1867,
+   "months": "IX–II",
+   "page": "fol. 127",
+   "place": "Buková",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1868,
+   "months": "V–II",
+   "page": "fol. 128",
+   "place": "Buková",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1858,
+   "months": "I–VIII",
+   "page": "251",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1858,
+   "year_to": 1861,
+   "months": "X–II",
+   "page": "252",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96a476-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96a476-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 39",
+ "parish": "Tovačov",
+ "places": [
+  "Oplocany"
+ ],
+ "records": {
+  "Z": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1784,
+   "months": "IX–XII",
+   "page": "fol. 2",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1785,
+   "months": "I–VII",
+   "page": "fol. 3",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1787,
+   "months": "I–VI",
+   "page": "fol. 6",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1791,
+   "months": "I–III",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1792,
+   "months": "IX–XII",
+   "page": "fol. 17",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1793,
+   "months": "IX–XII",
+   "page": "fol. 19",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1810,
+   "months": "XI–III",
+   "page": "fol. 45",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1810,
+   "months": "III–X",
+   "page": "fol. 46",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "X–VI",
+   "page": "fol. 47",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1824,
+   "page": "fol. 66",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1825,
+   "months": "II–X",
+   "page": "fol. 67",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "X–VI",
+   "page": "fol. 68",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1828,
+   "months": "VI–XI",
+   "page": "fol. 69",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

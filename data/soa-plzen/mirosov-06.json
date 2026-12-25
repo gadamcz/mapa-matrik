@@ -1117,6 +1117,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 230,
+   "type": "N",
+   "year": 1798,
+   "year_to": 1800,
+   "months": "VIII–IV",
+   "place": "Dobřív",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1787,
+   "months": "IX–XI",
+   "place": "Hrádek",
+   "by": "gadamcz"
+  },
+  {
    "scan": 283,
    "type": "N",
    "year": 1784,
@@ -1535,6 +1553,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-21"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ],
  "district": "Rokycany",

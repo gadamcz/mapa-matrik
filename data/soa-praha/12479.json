@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12479",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12479",
+ "signature": "Starý Rožmitál 36",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "Z": "1870–1887",
+  "iZ": "1870–1887"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1873,
+   "months": "I–VI",
+   "page": "9",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1880,
+   "page": "120",
+   "place": "Buková",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1873,
+   "year_to": 1875,
+   "months": "II–III",
+   "page": "234",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

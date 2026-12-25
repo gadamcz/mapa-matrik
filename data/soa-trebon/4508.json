@@ -11,6 +11,23 @@
  },
  "points": [
   {
+   "scan": 17,
+   "type": "N",
+   "year": 1825,
+   "months": "X–XI",
+   "page": "fol. 16",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "XII–I",
+   "page": "fol. 17",
+   "by": "gadamcz"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1828,
@@ -21,6 +38,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12486",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12486",
+ "signature": "Starý Rožmitál 24",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "iN": "1770–1802"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1780,
+   "letters": "U, W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1791,
+   "letters": "W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1783,
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1791,
+   "letters": "Z",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

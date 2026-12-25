@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10195",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10195",
+ "signature": "Obděnice 17",
+ "parish": "Obděnice",
+ "places": [
+  "Žemličkova Lhota"
+ ],
+ "records": {
+  "O": "1785–1902"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1788,
+   "months": "V–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1792,
+   "months": "IV–II",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

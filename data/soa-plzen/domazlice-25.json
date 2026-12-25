@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-25",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-25",
+ "signature": "Domažlice 25",
+ "parish": "Domažlice",
+ "places": [
+  "Nová Pasečnice",
+  "Stará Pasečnice"
+ ],
+ "records": {
+  "N": "1803–1814",
+  "O": "1803–1814",
+  "Z": "1803–1814"
+ },
+ "scans": 63,
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1803,
+   "page": "3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1804,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1805,
+   "page": "15",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4041",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4041",
+ "signature": "Bezno 18",
+ "parish": "Bezno",
+ "places": [
+  "Bezno"
+ ],
+ "records": {
+  "N": "1843–1873",
+  "O": "1844–1873",
+  "Z": "1843–1873"
+ },
+ "points": [
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1872,
+   "months": "VIII–IX",
+   "page": "fol. 263",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1853,
+   "months": "VI–I",
+   "page": "fol. 307–308",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1854,
+   "months": "XI–IV",
+   "page": "fol. 311–312",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1861,
+   "months": "IV–VIII",
+   "page": "fol. 333–334",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

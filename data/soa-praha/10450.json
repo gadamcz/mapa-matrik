@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10450",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10450",
+ "signature": "Obděnice (Nálesí)",
+ "parish": "Obděnice",
+ "places": [
+  "Nálesí",
+  "Ratiboř",
+  "Ratibořec"
+ ],
+ "records": {
+  "N": "1785–1812"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1805,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "XII–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1806,
+   "year_to": 1807,
+   "months": "VI–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1807,
+   "months": "II–VII",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

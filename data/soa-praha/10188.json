@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10188",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10188",
+ "signature": "Obděnice (Porešín)",
+ "parish": "Obděnice",
+ "places": [
+  "Porešín"
+ ],
+ "records": {
+  "N": "1785–1884"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "I–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1806,
+   "year_to": 1809,
+   "months": "III–V",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

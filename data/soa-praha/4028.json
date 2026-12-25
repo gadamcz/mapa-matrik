@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4028",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4028",
+ "signature": "Bezno 05",
+ "parish": "Bezno",
+ "records": {
+  "N": "1774–1784",
+  "iN": "1774–1784"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1777,
+   "months": "V–VII",
+   "page": "fol. 15",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1777,
+   "months": "VII–X",
+   "page": "fol. 16–17",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1777,
+   "months": "X–XII",
+   "page": "fol. 17–18",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII–XI",
+   "page": "fol. 21–22",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1783,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1783,
+   "months": "IX–X",
+   "page": "fol. 44–45",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

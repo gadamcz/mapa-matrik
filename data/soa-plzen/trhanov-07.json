@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "trhanov-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/trhanov-07",
+ "signature": "Trhanov 07",
+ "parish": "Trhanov",
+ "places": [
+  "Babylon",
+  "Pařezov"
+ ],
+ "records": {
+  "N": "1784–1833",
+  "O": "1784–1833",
+  "Z": "1784–1833"
+ },
+ "scans": 33,
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1818,
+   "year_to": 1820,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1789,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1792,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

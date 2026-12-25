@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stanetice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/stanetice-01",
+ "signature": "Stanětice 01",
+ "parish": "Stanětice",
+ "places": [
+  "Hříchovice",
+  "Oprechtice",
+  "Sedlice",
+  "Stanětice",
+  "Úlíkov",
+  "Zahořany"
+ ],
+ "records": {
+  "N": "1759–1781",
+  "O": "1759–1781",
+  "Z": "1759–1781"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1771,
+   "page": "169–170",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1771,
+   "page": "171–172",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10982",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10982",
+ "signature": "Pečice 09",
+ "parish": "Pečice",
+ "records": {
+  "iN": "1786–1839",
+  "iZ": "1786–1839"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "P",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "iN",
+   "year": 1809,
+   "year_to": 1839,
+   "letters": "Z",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

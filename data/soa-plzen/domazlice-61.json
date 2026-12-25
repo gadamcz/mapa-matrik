@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-61",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-61",
+ "signature": "Domažlice 61",
+ "parish": "Domažlice",
+ "records": {
+  "iO": "1637–1754"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "iO",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "letters": "L",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "letters": "R",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

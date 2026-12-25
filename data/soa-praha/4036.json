@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4036",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4036",
+ "signature": "Bezno 13",
+ "parish": "Bezno",
+ "places": [
+  "Němyslovice"
+ ],
+ "records": {
+  "N": "1801–1832",
+  "O": "1801–1812"
+ },
+ "notes": [
+  "Roky v records zčásti jen podle přečtených snímků; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1801,
+   "months": "II–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1804,
+   "months": "I–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "VIII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1806,
+   "months": "XI–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1808,
+   "months": "X–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1808,
+   "year_to": 1810,
+   "months": "X–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1811,
+   "months": "II–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1812,
+   "months": "I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "XI–VI",
+   "place": "Němyslovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1803,
+   "months": "IX–X",
+   "place": "Němyslovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1804,
+   "months": "I–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1811,
+   "months": "I–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "VIII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1812,
+   "months": "II–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1812,
+   "months": "VIII–XI",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

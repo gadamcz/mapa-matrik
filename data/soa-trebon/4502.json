@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4502",
+ "url": "https://digi.ceskearchivy.cz/4502",
+ "signature": "Jistebnice 5",
+ "parish": "Jistebnice",
+ "records": {
+  "N": "1711–1744"
+ },
+ "points": [
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1724,
+   "months": "IX–X",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4789",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4789",
+ "signature": "4910",
+ "parish": "Vizovice",
+ "records": {
+  "N": "1768–1784",
+  "O": "1768–1784"
+ },
+ "points": [
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1773,
+   "months": "II–VI",
+   "page": "34–35",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1773,
+   "months": "VI–IX",
+   "page": "36–37",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1773,
+   "months": "IX–XI",
+   "page": "38–39",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "XI–I",
+   "page": "40–41",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1774,
+   "months": "I–II",
+   "page": "42–43",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1774,
+   "months": "II–VIII",
+   "page": "44–45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1774,
+   "months": "VIII–XI",
+   "page": "46–47",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "XI–I",
+   "page": "48–49",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1775,
+   "months": "I–II",
+   "page": "50–51",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1775,
+   "months": "V–VIII",
+   "page": "52–53",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1775,
+   "months": "VIII–XI",
+   "page": "54–55",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "page": "56–57",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XI–II",
+   "page": "58–59",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1776,
+   "months": "II–V",
+   "page": "60–61",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1776,
+   "months": "V–IX",
+   "page": "62–63",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 182,
+   "type": "O",
+   "year": 1776,
+   "months": "IX–XI",
+   "page": "64–65",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1777,
+   "months": "I–III",
+   "page": "66–67",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1777,
+   "months": "IV–VIII",
+   "page": "68–69",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1777,
+   "months": "VIII–XI",
+   "page": "70–71",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "XI–II",
+   "page": "72–73",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1778,
+   "months": "II–X",
+   "page": "74–75",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1778,
+   "months": "XI",
+   "page": "76–77",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XI–II",
+   "page": "78–79",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1779,
+   "months": "II–VIII",
+   "page": "80–81",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1779,
+   "months": "X–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1779,
+   "months": "IX–X",
+   "place": "Pozděchov",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1779,
+   "months": "XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1780,
+   "months": "I",
+   "page": "88–89",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1780,
+   "months": "I–VI",
+   "page": "90–91",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1781,
+   "page": "100–101",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1781,
+   "page": "102–103",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1782,
+   "months": "I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1782,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1782,
+   "months": "II–VIII",
+   "page": "108–109",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 205,
+   "type": "O",
+   "year": 1782,
+   "months": "VIII–XI",
+   "page": "118–119",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "X–II",
+   "page": "112–113",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1783,
+   "months": "II–VI",
+   "page": "114–115",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "VII–I",
+   "page": "116–117",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1784,
+   "months": "I–II",
+   "page": "118–119",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1784,
+   "months": "IV–V",
+   "page": "120–121",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

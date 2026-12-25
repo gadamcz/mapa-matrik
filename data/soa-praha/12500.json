@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12500",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12500",
+ "signature": "Starý Rožmitál 10",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "O": "1788–1794"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1789,
+   "months": "I–VI",
+   "page": "1",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "X–XI",
+   "page": "2",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "XI–XI",
+   "page": "3",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "XI–IV",
+   "page": "4",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "IX–XI",
+   "page": "5",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

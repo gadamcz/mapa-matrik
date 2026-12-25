@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5935",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5935",
+ "signature": "9516",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "N": "1871–1875"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1872,
+   "months": "IV–V",
+   "page": "fol. 136",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1872,
+   "months": "V",
+   "page": "fol. 138",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

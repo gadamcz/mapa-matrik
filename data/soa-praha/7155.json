@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7155",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7155",
+ "signature": "Kováň 03",
+ "parish": "Kováň",
+ "records": {
+  "O": "1766–1805",
+  "iO": "1784–1805"
+ },
+ "points": [
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "page": "fol. 13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "XI–VIII",
+   "page": "fol. 13v–14",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1779,
+   "page": "fol. 16",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1781,
+   "page": "fol. 19",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "letters": "C/Č–E",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "iO",
+   "letters": "F, G, H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "iO",
+   "letters": "T, U, W, Z",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

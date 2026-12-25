@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12100",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12100",
+ "signature": "Slivice 25",
+ "parish": "Slivice",
+ "records": {
+  "iN": "1766–1786",
+  "iZ": "1738–1765"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "iN",
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "year": 1769,
+   "year_to": 1779,
+   "letters": "C/Č",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "C/Č",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

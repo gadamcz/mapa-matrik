@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12501",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12501",
+ "signature": "Starý Rožmitál 09",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1788–1794"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1790,
+   "months": "II–III",
+   "page": "9",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1790,
+   "months": "III–VI",
+   "page": "10",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1791,
+   "months": "VII–IX",
+   "page": "15",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "X–I",
+   "page": "16",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1792,
+   "months": "I–IV",
+   "page": "17",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1792,
+   "months": "IV–VIII",
+   "page": "18",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1792,
+   "months": "VIII–IX",
+   "page": "19",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1792,
+   "months": "X–XI",
+   "page": "20",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "XII–I",
+   "page": "21",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1793,
+   "months": "I–II",
+   "page": "22",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1793,
+   "months": "II–IV",
+   "page": "23",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1793,
+   "months": "IV–VI",
+   "page": "24",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1793,
+   "months": "IX–X",
+   "page": "26",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "XI–I",
+   "page": "27",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

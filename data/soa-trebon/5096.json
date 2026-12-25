@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5096",
+ "url": "https://digi.ceskearchivy.cz/5096",
+ "signature": "Lašovice 1",
+ "parish": "Lašovice",
+ "records": {
+  "N": "1744–1771"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1754,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1756,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1757,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1758,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1759,
+   "months": "VII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1759,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1761,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1761,
+   "months": "IV–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1764,
+   "months": "IX–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1765,
+   "months": "VI–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1767,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1768,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1768,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1769,
+   "months": "VII–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1770,
+   "months": "IV–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1770,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1771,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1771,
+   "months": "IV–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1771,
+   "months": "IX–XI",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8827",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8827",
+ "signature": "Mnichovo Hradiště 16",
+ "parish": "Mnichovo Hradiště",
+ "places": [
+  "Mnichovo Hradiště"
+ ],
+ "records": {
+  "O": "1864–1886"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 60",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 61",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 62",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 63",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 64",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 65",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "X–V",
+   "page": "fol. 66",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

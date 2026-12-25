@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6508",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6508",
+ "signature": "Klučenice 07",
+ "parish": "Klučenice",
+ "records": {
+  "O": "1778–1784"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1778,
+   "months": "V–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "page": "2–3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1783,
+   "months": "I–V",
+   "page": "4–5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1783,
+   "months": "II–XI",
+   "page": "6–7",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XI–V",
+   "page": "8–9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1784,
+   "months": "VII",
+   "page": "10",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

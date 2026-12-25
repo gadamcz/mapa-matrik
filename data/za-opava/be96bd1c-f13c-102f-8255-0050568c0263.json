@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96bd1c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96bd1c-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 21",
+ "parish": "Tovačov",
+ "records": {
+  "O": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1771,
+   "months": "V–VIII",
+   "page": "2",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1771,
+   "months": "IV–VIII",
+   "page": "4",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1773,
+   "months": "IV–X",
+   "page": "7",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1773,
+   "months": "XI–XII",
+   "page": "8",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1774,
+   "months": "I–VI",
+   "page": "9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1774,
+   "months": "VII–XII",
+   "page": "10",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1775,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1775,
+   "months": "III–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1775,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1776,
+   "months": "I–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1776,
+   "months": "VI–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1778,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1771,
+   "months": "V–XII",
+   "page": "43",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1772,
+   "months": "I–VII",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-16",
+ "signature": "Domažlice 16",
+ "parish": "Domažlice",
+ "places": [
+  "Nová Pasečnice",
+  "Stará Pasečnice"
+ ],
+ "records": {
+  "N": "1784–1802",
+  "O": "1784–1802",
+  "Z": "1784–1802"
+ },
+ "scans": 57,
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1790,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1793,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1797,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1797,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "VI–III",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "III–VII",
+   "page": "2–3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1786,
+   "months": "VII–XII",
+   "page": "4–5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "II–VI",
+   "page": "6–7",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1798,
+   "months": "XI–III",
+   "page": "53–54",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1799,
+   "months": "IV–X",
+   "page": "61–62",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1799,
+   "months": "X–XII",
+   "page": "63–64",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1800,
+   "months": "VI–XI",
+   "page": "67–68",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1801,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1802,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

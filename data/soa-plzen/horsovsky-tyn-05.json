@@ -1,0 +1,272 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsovsky-tyn-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsovsky-tyn-05",
+ "signature": "Horšovský Týn 05",
+ "parish": "Horšovský Týn",
+ "places": [
+  "Bozdíš",
+  "Božkovy",
+  "Horšovský Týn",
+  "Milavče",
+  "Semošice",
+  "Třebnice",
+  "Valdorf"
+ ],
+ "records": {
+  "N": "1699–1742",
+  "O": "1699–1740",
+  "Z": "1699–1740"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XII–I",
+   "page": "42–43",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1729,
+   "months": "III–X",
+   "page": "44–45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "X–V",
+   "page": "46–47",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1730,
+   "months": "V–XII",
+   "page": "48–49",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XII–VI",
+   "page": "50–51",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1731,
+   "months": "VI–XII",
+   "page": "52–53",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XII–V",
+   "page": "54–55",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1732,
+   "months": "V–XI",
+   "page": "56–57",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XI–V",
+   "page": "58–59",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1733,
+   "months": "V–X",
+   "page": "60–61",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "X–II",
+   "page": "62–63",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1734,
+   "months": "II–VII",
+   "page": "64–65",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "VII–I",
+   "page": "66–67",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1735,
+   "months": "I–VI",
+   "page": "68–69",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "VI–I",
+   "page": "70–71",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1736,
+   "months": "I–V",
+   "page": "72–73",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1736,
+   "months": "V–X",
+   "page": "74–75",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XI–V",
+   "page": "76–77",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1737,
+   "months": "V–XI",
+   "page": "78–79",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "XII–VI",
+   "page": "80–81",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1738,
+   "months": "VII–XI",
+   "page": "82–83",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "V–VII",
+   "page": "336–337",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1730,
+   "months": "IX–II",
+   "page": "338–339",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1732,
+   "months": "IV–III",
+   "page": "340–341",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "III–II",
+   "page": "342–343",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "III–III",
+   "page": "344–345",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "IV–V",
+   "page": "346–347",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1738,
+   "months": "IV–XII",
+   "page": "352–353",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3599",
+ "url": "https://digi.ceskearchivy.cz/3599",
+ "signature": "Hodušín 8",
+ "parish": "Hodušín",
+ "records": {
+  "O": "1787–1801"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1797,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14060",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14060",
+ "signature": "Mladá Boleslav 83",
+ "parish": "Mladá Boleslav",
+ "records": {
+  "N": "1903–1906"
+ },
+ "points": [
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 207",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 211",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 213",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 214",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 215",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 216",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1905,
+   "months": "III–V",
+   "page": "fol. 217",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

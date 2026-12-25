@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5556",
+ "url": "https://digi.ceskearchivy.cz/5556",
+ "signature": "Milevsko (id 5556)",
+ "parish": "Milevsko",
+ "records": {
+  "O": "1865–1886",
+  "iO": "1865–1886"
+ },
+ "points": [
+  {
+   "scan": 142,
+   "type": "O",
+   "year": 1872,
+   "months": "I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1872,
+   "months": "I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1876,
+   "months": "VI–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1877,
+   "months": "VIII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1878,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 396,
+   "type": "O",
+   "year": 1885,
+   "months": "VIII–IX",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

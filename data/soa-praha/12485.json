@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12485",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12485",
+ "signature": "Starý Rožmitál 25",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "iO": "1795–1864"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1814,
+   "year_to": 1842,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1842,
+   "year_to": 1864,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "letters": "T",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1858,
+   "letters": "W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "iO",
+   "year": 1858,
+   "year_to": 1864,
+   "letters": "V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 51,
+   "type": "iO",
+   "year": 1803,
+   "year_to": 1842,
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "iO",
+   "year": 1843,
+   "year_to": 1864,
+   "letters": "Z",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

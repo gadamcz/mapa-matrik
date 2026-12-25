@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1706,
+   "months": "II–X",
+   "by": "gadamcz"
+  },
+  {
    "scan": 15,
    "type": "N",
    "year": 1709,
@@ -43,6 +50,20 @@
    "by": "gadamcz"
   },
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1716,
+   "months": "III–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1718,
+   "months": "IV–XI",
+   "by": "gadamcz"
+  },
+  {
    "scan": 29,
    "type": "N",
    "year": 1719,
@@ -56,6 +77,13 @@
    "year": 1723,
    "year_to": 1724,
    "months": "X–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1726,
+   "months": "II–VIII",
    "by": "gadamcz"
   },
   {
@@ -115,6 +143,20 @@
    "year": 1728,
    "year_to": 1730,
    "months": "XII–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1730,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1730,
+   "months": "V–X",
    "by": "gadamcz"
   },
   {

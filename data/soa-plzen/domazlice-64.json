@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-64",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-64",
+ "signature": "Domažlice 64",
+ "parish": "Domažlice",
+ "records": {
+  "iN": "1748–1827"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "iN",
+   "year": 1803,
+   "year_to": 1814,
+   "letters": "A",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

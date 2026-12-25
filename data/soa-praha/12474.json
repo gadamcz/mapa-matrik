@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12474",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12474",
+ "signature": "Starý Rožmitál 31",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1860–1878"
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1860,
+   "months": "I–VII",
+   "page": "283",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1860,
+   "year_to": 1861,
+   "months": "VII–VI",
+   "page": "284",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1861,
+   "year_to": 1862,
+   "months": "VI–I",
+   "page": "285",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1862,
+   "months": "I–VI",
+   "page": "286",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "VII–III",
+   "page": "287",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1863,
+   "months": "III–XI",
+   "page": "288",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "XI–VII",
+   "page": "289",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1864,
+   "year_to": 1865,
+   "months": "VIII–V",
+   "page": "290",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

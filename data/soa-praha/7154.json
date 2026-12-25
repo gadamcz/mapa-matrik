@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7154",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7154",
+ "signature": "Kováň 02",
+ "parish": "Kováň",
+ "records": {
+  "N": "1766–1805",
+  "iN": "1766–1805"
+ },
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1778,
+   "months": "X–XII",
+   "page": "fol. 36–37",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1781,
+   "months": "V–IX",
+   "page": "fol. 44–45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1782,
+   "months": "IX–XII",
+   "page": "fol. 48–49",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–VIII",
+   "page": "fol. 50–51",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1796,
+   "months": "VII–VIII",
+   "page": "fol. 119v–120",
+   "place": "Spikaly",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XII–V",
+   "page": "fol. 140–141",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 141,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1795,
+   "letters": "H",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

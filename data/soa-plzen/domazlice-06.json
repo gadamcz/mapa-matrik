@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-06",
+ "signature": "Domažlice 06",
+ "parish": "Domažlice",
+ "records": {
+  "O": "1771–1784"
+ },
+ "scans": 105,
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1776,
+   "months": "XI–XI",
+   "page": "97–98",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

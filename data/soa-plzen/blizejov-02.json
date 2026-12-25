@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blizejov-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/blizejov-02",
+ "signature": "Blížejov 02",
+ "parish": "Blížejov",
+ "places": [
+  "Blížejov",
+  "Chotiměř",
+  "Lazce",
+  "Malonice",
+  "Mimov",
+  "Močerady",
+  "Mrchojedy",
+  "Nahošice",
+  "Nové Dvory",
+  "Osvračín",
+  "Přívozec",
+  "Výrov"
+ ],
+ "records": {
+  "N": "1711–1733",
+  "O": "1711–1733",
+  "Z": "1711–1733"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1724,
+   "months": "VI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1724,
+   "months": "VI–XII",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

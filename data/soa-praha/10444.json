@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10444",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10444",
+ "signature": "Obděnice 01",
+ "parish": "Obděnice",
+ "places": [
+  "Obděnice"
+ ],
+ "records": {
+  "N": "1785–1822"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1804,
+   "months": "VII–XI",
+   "page": "55",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1806,
+   "page": "60",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

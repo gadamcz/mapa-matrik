@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kdyne-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/kdyne-23",
+ "signature": "Kdyně 23",
+ "parish": "Kdyně",
+ "places": [
+  "Branišov",
+  "Brnířov",
+  "Dobříkov",
+  "Hluboká",
+  "Kdyně",
+  "Kout na Šumavě",
+  "Nová Ves",
+  "Prapořiště",
+  "Starec"
+ ],
+ "records": {
+  "iN": "1768–1784",
+  "iO": "1717–1783"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "iO",
+   "letters": "I/J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "E",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

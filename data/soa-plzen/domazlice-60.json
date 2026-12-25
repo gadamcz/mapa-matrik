@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-60",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-60",
+ "signature": "Domažlice 60",
+ "parish": "Domažlice",
+ "records": {
+  "iN": "1694–1754"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "iN",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1735,
+   "year_to": 1737,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 71,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 73,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 76,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 77,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 81,
+   "type": "iN",
+   "place": "Stráž",
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

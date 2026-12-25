@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-65",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-65",
+ "signature": "Domažlice 65",
+ "parish": "Domažlice",
+ "records": {
+  "iO": "1747–1827"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "iO",
+   "letters": "C/Č",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "letters": "C/Č, V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "letters": "H, V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "letters": "H, V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "iO",
+   "year": 1747,
+   "year_to": 1752,
+   "letters": "V/W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "iO",
+   "year": 1753,
+   "year_to": 1764,
+   "letters": "V/W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "iO",
+   "year": 1764,
+   "year_to": 1783,
+   "letters": "V/W",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

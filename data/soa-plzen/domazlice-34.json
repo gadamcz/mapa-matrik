@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-34",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-34",
+ "signature": "Domažlice 34",
+ "parish": "Domažlice",
+ "records": {
+  "O": "1828–1837"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1829,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1829,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

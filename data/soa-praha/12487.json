@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12487",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12487",
+ "signature": "Starý Rožmitál 23",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "Z": "1859–1869"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1861,
+   "months": "II–V",
+   "page": "fol. 105",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1861,
+   "year_to": 1863,
+   "months": "V–VI",
+   "page": "fol. 106",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "VII–XII",
+   "page": "fol. 107",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1868,
+   "months": "X–IV",
+   "page": "fol. 109",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

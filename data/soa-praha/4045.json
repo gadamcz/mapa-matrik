@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4045",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4045",
+ "signature": "Bezno 22",
+ "parish": "Bezno",
+ "places": [
+  "Němyslovice"
+ ],
+ "records": {
+  "N": "1874–1902",
+  "O": "1874–1902",
+  "Z": "1874–1902"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1874,
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1875,
+   "year_to": 1876,
+   "page": "2",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1881,
+   "year_to": 1882,
+   "months": "VIII–I",
+   "page": "15",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1894,
+   "page": "45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1901,
+   "year_to": 1902,
+   "months": "XI–III",
+   "page": "68",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1889,
+   "page": "11",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1893,
+   "page": "14",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

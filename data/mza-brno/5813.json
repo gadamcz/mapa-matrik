@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5813",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5813",
+ "signature": "9281",
+ "parish": "Mostkovice",
+ "places": [
+  "Domamyslice"
+ ],
+ "records": {
+  "N": "1785–1818",
+  "O": "1785–1857",
+  "Z": "1785–1831"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1791,
+   "page": "2–5",
+   "place": "Domamyslice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1791,
+   "page": "2–5",
+   "place": "Domamyslice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1793,
+   "page": "6–7",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1795,
+   "page": "8–9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1794,
+   "page": "22–23",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1796,
+   "page": "28–29",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1797,
+   "page": "30–31",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "26–27",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1809,
+   "page": "42–43",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1823,
+   "page": "66–67",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

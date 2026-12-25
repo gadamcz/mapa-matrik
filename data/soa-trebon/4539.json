@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4539",
+ "url": "https://digi.ceskearchivy.cz/4539",
+ "signature": "Jistebnice 42",
+ "parish": "Jistebnice",
+ "records": {
+  "iZ": "1711–1789"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "iZ",
+   "year": 1724,
+   "year_to": 1750,
+   "letters": "C",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "iZ",
+   "year": 1750,
+   "year_to": 1772,
+   "letters": "C",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

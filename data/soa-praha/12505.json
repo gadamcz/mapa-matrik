@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12505",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12505",
+ "signature": "Starý Rožmitál (id 12505)",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1770–1787"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1782,
+   "months": "X–XI",
+   "page": "204–205",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1782,
+   "months": "XI–XII",
+   "page": "206–207",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "XI–I",
+   "page": "268–269",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1785,
+   "months": "III–VI",
+   "page": "272–273",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

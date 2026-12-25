@@ -1,0 +1,223 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6502",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6502",
+ "signature": "Klučenice 01",
+ "parish": "Klučenice",
+ "records": {
+  "N": "1718–1763",
+  "O": "1718–1769",
+  "Z": "1718–1777"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "XII–V",
+   "page": "94–95",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1748,
+   "months": "I–VI",
+   "page": "98–99",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1749,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1750,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1751,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1752,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1752,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1753,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1754,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1754,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1755,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1756,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1756,
+   "months": "VII–X",
+   "page": "134–135",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "VIII–III",
+   "page": "138–139",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1758,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1758,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1759,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1759,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1760,
+   "months": "III–VIII",
+   "page": "152–153",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1761,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1763,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XI–II",
+   "page": "22–23",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1745,
+   "months": "II–V",
+   "page": "23–24",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "X–II",
+   "page": "25–26",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1746,
+   "year_to": 1748,
+   "months": "II–VII",
+   "page": "27–28",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XI–VI",
+   "page": "29–30",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "I–XI",
+   "page": "31–32",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "XI–XI",
+   "page": "33–34",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

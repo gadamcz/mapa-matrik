@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5927",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5927",
+ "signature": "9508",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "N": "1826–1832"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1826,
+   "months": "X",
+   "page": "fol. 26",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "page": "fol. 70",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1829,
+   "page": "fol. 112",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1829,
+   "months": "IV",
+   "page": "fol. 116",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1830,
+   "months": "IV–V",
+   "page": "fol. 155",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1830,
+   "page": "fol. 165",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1831,
+   "months": "I",
+   "page": "fol. 184",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1832,
+   "page": "fol. 223",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

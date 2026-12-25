@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-31",
+ "signature": "Domažlice 31",
+ "parish": "Domažlice",
+ "places": [
+  "Nová Pasečnice",
+  "Stará Pasečnice"
+ ],
+ "records": {
+  "N": "1815–1827",
+  "O": "1815–1827",
+  "Z": "1815–1827"
+ },
+ "scans": 49,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1823,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1825,
+   "page": "9–10",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1827,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

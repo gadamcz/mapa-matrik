@@ -1,0 +1,203 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4251",
+ "url": "https://digi.ceskearchivy.cz/4251",
+ "signature": "Chyšky 2",
+ "parish": "Chyšky",
+ "records": {
+  "N": "1714–1743",
+  "O": "1714–1743",
+  "Z": "1714–1743"
+ },
+ "points": [
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "VI–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1714,
+   "year_to": 1715,
+   "months": "I–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1716,
+   "year_to": 1717,
+   "months": "VII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1717,
+   "months": "I–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1718,
+   "year_to": 1719,
+   "months": "VIII–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1719,
+   "months": "V–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1721,
+   "months": "IV–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "XI–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1726,
+   "months": "XII–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1728,
+   "months": "III–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "II–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1732,
+   "months": "V–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1733,
+   "months": "VI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1734,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "VIII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1736,
+   "months": "VI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1737,
+   "months": "VI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1738,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1738,
+   "months": "V–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XI–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1739,
+   "months": "V–X",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

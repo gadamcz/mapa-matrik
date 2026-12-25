@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5113",
+ "url": "https://digi.ceskearchivy.cz/5113",
+ "signature": "Lašovice 18",
+ "parish": "Lašovice",
+ "records": {
+  "iN": "1784–1862",
+  "iO": "1784–1862",
+  "iZ": "1784–1862"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "iO",
+   "letters": "K",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

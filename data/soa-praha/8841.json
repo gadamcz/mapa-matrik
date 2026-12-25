@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8841",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8841",
+ "signature": "Mnichovo Hradiště 30",
+ "parish": "Mnichovo Hradiště",
+ "places": [
+  "Malý Ptýrov"
+ ],
+ "records": {
+  "N": "1804–1903",
+  "O": "1804–1903",
+  "Z": "1804–1903"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1806,
+   "months": "I–IV",
+   "page": "fol. 1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1842,
+   "year_to": 1850,
+   "page": "8–9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1858,
+   "page": "10–11",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1860,
+   "year_to": 1864,
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1872,
+   "months": "II–IV",
+   "page": "16–17",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1895,
+   "year_to": 1896,
+   "page": "38–39",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

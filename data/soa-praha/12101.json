@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12101",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12101",
+ "signature": "Slivice 15",
+ "parish": "Slivice",
+ "records": {
+  "O": "1737–1786"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1783,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1783,
+   "months": "V–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XI–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1784,
+   "months": "II–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1786,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1785,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

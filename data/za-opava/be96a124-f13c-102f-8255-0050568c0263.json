@@ -1,0 +1,533 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96a124-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96a124-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 32",
+ "parish": "Tovačov",
+ "records": {
+  "Z": "1771–1784"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1771,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1771,
+   "months": "VI–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1771,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1771,
+   "months": "X–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1772,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1772,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1773,
+   "months": "V–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1773,
+   "months": "IX–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "XII–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1774,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1775,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1775,
+   "months": "III–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1775,
+   "months": "VII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1776,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1776,
+   "months": "VI–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1776,
+   "months": "X–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1777,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1777,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1777,
+   "months": "V–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1778,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1778,
+   "months": "III–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1779,
+   "months": "IV–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1779,
+   "months": "VI–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1779,
+   "months": "XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1780,
+   "months": "V–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1780,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1781,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1781,
+   "months": "IV–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1781,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1782,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1782,
+   "months": "III–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1782,
+   "months": "VII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1782,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1783,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1783,
+   "months": "III–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1783,
+   "months": "VI–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1783,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XII–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1784,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1784,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1771,
+   "months": "I–V",
+   "page": "83",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1772,
+   "months": "I–VIII",
+   "page": "85",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1772,
+   "year_to": 1773,
+   "months": "IX–II",
+   "page": "86",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1773,
+   "months": "III–VIII",
+   "page": "87",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "IX–X",
+   "page": "88",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "X–I",
+   "page": "89",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1775,
+   "months": "II–XII",
+   "page": "90",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1776,
+   "months": "I–III",
+   "page": "91",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "IV–II",
+   "page": "92",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1777,
+   "months": "III–X",
+   "page": "93",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "X–VII",
+   "page": "94",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "VII–III",
+   "page": "95",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1779,
+   "months": "III–IX",
+   "page": "96",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "X–IX",
+   "page": "97",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "X–VI",
+   "page": "98",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "VII–III",
+   "page": "99",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1782,
+   "months": "III–IX",
+   "page": "100",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "X–II",
+   "page": "101",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1783,
+   "months": "III–VII",
+   "page": "102",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "VIII–II",
+   "page": "103",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1784,
+   "months": "II–IV",
+   "page": "104",
+   "place": "Oplocany",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "X–III",
+   "page": "175",
+   "place": "Věrovany",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

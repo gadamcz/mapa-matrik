@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4501",
+ "url": "https://digi.ceskearchivy.cz/4501",
+ "signature": "Jistebnice 4",
+ "parish": "Jistebnice",
+ "records": {
+  "N": "1688–1711",
+  "O": "1690–1697"
+ },
+ "notes": [
+  "Roky v records zčásti jen podle přečtených snímků; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1692,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1697,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1699,
+   "months": "IV–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1700,
+   "months": "III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1690,
+   "months": "VII–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1694,
+   "months": "I–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "X–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1695,
+   "months": "I–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1696,
+   "months": "XI–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1696,
+   "months": "II–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "XI–X",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

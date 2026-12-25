@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12098",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12098",
+ "signature": "Slivice 05",
+ "parish": "Slivice",
+ "records": {
+  "N": "1766–1786",
+  "Z": "1765–1786"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1766,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1766,
+   "months": "II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1766,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1766,
+   "months": "III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1766,
+   "months": "III–IV",
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1766,
+   "months": "IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1766,
+   "months": "IV–V",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

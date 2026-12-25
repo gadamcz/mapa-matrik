@@ -19,17 +19,54 @@
   {
    "scan": 17,
    "type": "O",
+   "year": 1796,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "O",
    "year": 1794,
    "year_to": 1796,
    "place": "Držkrajov",
    "by": "vmachek"
   },
   {
-   "scan": 17,
+   "scan": 58,
    "type": "O",
-   "year": 1796,
-   "months": "V",
-   "by": "matriky-index"
+   "year": 1784,
+   "year_to": 1786,
+   "months": "X–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1793,
+   "months": "VII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1799,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1800,
+   "months": "VII–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1796,
+   "by": "gadamcz"
   },
   {
    "scan": 85,
@@ -56,6 +93,10 @@
   },
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
    "date": "2026-12-25"
   }
  ]

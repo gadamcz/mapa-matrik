@@ -1,0 +1,194 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96b290-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96b290-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 3",
+ "parish": "Tovačov",
+ "records": {
+  "N": "1751–1771",
+  "O": "1751–1771",
+  "Z": "1751–1771"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1751,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1751,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1751,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1751,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1751,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1751,
+   "months": "X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1751,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1752,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1767,
+   "months": "VI–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1767,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1767,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1768,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1768,
+   "months": "VII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1768,
+   "months": "IX–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1768,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1769,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1769,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1769,
+   "months": "VII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1769,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1769,
+   "months": "XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1758,
+   "months": "I–VII",
+   "page": "40–41",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1764,
+   "months": "I–III",
+   "page": "72–73",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1765,
+   "months": "I–V",
+   "page": "78–79",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1767,
+   "months": "IV–VI",
+   "page": "92–93",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

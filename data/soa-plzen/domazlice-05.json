@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-05",
+ "signature": "Domažlice 05",
+ "parish": "Domažlice",
+ "records": {
+  "N": "1747–1771",
+  "O": "1747–1771",
+  "Z": "1747–1771"
+ },
+ "scans": 523,
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1749,
+   "months": "VIII–IX",
+   "page": "34–35",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1749,
+   "months": "IX–X",
+   "page": "36–37",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1749,
+   "months": "X–XI",
+   "page": "38–39",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1763,
+   "months": "X–XI",
+   "page": "122–123",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 326,
+   "type": "O",
+   "year": 1763,
+   "months": "XI",
+   "page": "124–125",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

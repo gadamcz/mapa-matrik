@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12495",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12495",
+ "signature": "Starý Rožmitál 15",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1846–1859"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1846,
+   "months": "II–IV",
+   "page": "fol. 2",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

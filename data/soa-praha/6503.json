@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6503",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6503",
+ "signature": "Klučenice 02",
+ "parish": "Klučenice",
+ "records": {
+  "N": "1764–1777",
+  "O": "1770–1777"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1764,
+   "months": "V–XI",
+   "page": "4–5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "X–XI",
+   "page": "227–228",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10190",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10190",
+ "signature": "Obděnice 12",
+ "parish": "Obděnice",
+ "places": [
+  "Obděnice"
+ ],
+ "records": {
+  "O": "1785–1885"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1790,
+   "months": "XII–I",
+   "page": "2–3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "I–XI",
+   "page": "4–5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "I–XI",
+   "page": "6–7",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "II–X",
+   "page": "8–9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1803,
+   "months": "X–XI",
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1809,
+   "months": "X–II",
+   "page": "14–15",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

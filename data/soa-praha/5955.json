@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5955",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5955",
+ "signature": "Chotětov 02",
+ "parish": "Chotětov",
+ "records": {
+  "N": "1712–1757",
+  "O": "1712–1757",
+  "Z": "1712–1757"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1712,
+   "months": "V–VIII",
+   "page": "2–3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "IX–I",
+   "page": "16–17",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "VI–III",
+   "page": "118–119",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "XI–XI",
+   "page": "166–167",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1750,
+   "months": "V–VIII",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

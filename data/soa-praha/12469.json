@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12469",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12469",
+ "signature": "Starý Rožmitál 41",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1882–1913"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1883,
+   "months": "IV–VI",
+   "page": "13",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1883,
+   "months": "VI–VII",
+   "page": "14",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1883,
+   "months": "VII–VIII",
+   "page": "15",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1884,
+   "months": "IV–VI",
+   "page": "23",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1884,
+   "months": "VIII–IX",
+   "page": "26",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1894,
+   "months": "V",
+   "page": "fol. 126",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1894,
+   "months": "VII–VIII",
+   "page": "fol. 128",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1898,
+   "months": "II–III",
+   "page": "fol. 162",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1898,
+   "months": "V–VI",
+   "page": "fol. 164",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1903,
+   "months": "V–VI",
+   "page": "fol. 222",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1903,
+   "months": "VII–VIII",
+   "page": "fol. 224",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1905,
+   "months": "I",
+   "page": "fol. 244",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1905,
+   "months": "II–III",
+   "page": "fol. 246",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

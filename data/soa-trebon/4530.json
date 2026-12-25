@@ -11,6 +11,71 @@
  },
  "points": [
   {
+   "scan": 21,
+   "type": "N",
+   "year": 1776,
+   "months": "VI–IX",
+   "page": "451–452",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1776,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1777,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1777,
+   "months": "IV–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1777,
+   "months": "VII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1777,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "XII–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1778,
+   "months": "IV–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1778,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
    "scan": 80,
    "type": "O",
    "year": 1780,
@@ -22,6 +87,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

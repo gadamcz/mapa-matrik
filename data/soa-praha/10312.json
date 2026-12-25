@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10312",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10312",
+ "signature": "Obděnice 21",
+ "parish": "Obděnice",
+ "places": [
+  "Žemličkova Lhota"
+ ],
+ "records": {
+  "Z": "1785–1902"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1827,
+   "months": "VI–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1830,
+   "months": "V–II",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

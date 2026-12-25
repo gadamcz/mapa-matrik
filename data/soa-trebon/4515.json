@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4515",
+ "url": "https://digi.ceskearchivy.cz/4515",
+ "signature": "Jistebnice 18",
+ "parish": "Jistebnice",
+ "records": {
+  "O": "1784–1799"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1792,
+   "page": "8",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

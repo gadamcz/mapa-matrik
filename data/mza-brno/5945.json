@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5945",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5945",
+ "signature": "9540",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "O": "1779–1784"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1782,
+   "months": "IV–VI",
+   "page": "fol. 22",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

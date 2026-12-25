@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96b196-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96b196-f13c-102f-8255-0050568c0263",
+ "signature": "D XII 5",
+ "parish": "Tovačov",
+ "records": {
+  "N": "1784–1809",
+  "iN": "1784–1809"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1793,
+   "page": "fol. 43",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1793,
+   "months": "X–XII",
+   "page": "fol. 46",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1801,
+   "months": "V–VIII",
+   "page": "fol. 110",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1809,
+   "months": "X–XII",
+   "page": "173",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4091",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4091",
+ "signature": "4275",
+ "parish": "Jasenná",
+ "places": [
+  "Ublo"
+ ],
+ "records": {
+  "N": "1785–1840",
+  "O": "1785–1840",
+  "Z": "1785–1840"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1819,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1822,
+   "year_to": 1823,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

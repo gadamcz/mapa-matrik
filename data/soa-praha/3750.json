@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3750",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3750",
+ "signature": "Bakov nad Jizerou 06",
+ "parish": "Bakov nad Jizerou",
+ "records": {
+  "Z": "1779–1858"
+ },
+ "points": [
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1818,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

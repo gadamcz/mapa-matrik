@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4029",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4029",
+ "signature": "Bezno 06",
+ "parish": "Bezno",
+ "records": {
+  "N": "1784–1801"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "VII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1786,
+   "months": "II–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "VIII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1787,
+   "months": "III–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "286–287",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "page": "287–288",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1787,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "page": "292–293",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

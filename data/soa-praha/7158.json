@@ -1,0 +1,130 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7158",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7158",
+ "signature": "Kováň 06",
+ "parish": "Kováň",
+ "places": [
+  "Katusice"
+ ],
+ "records": {
+  "N": "1804–1825",
+  "O": "1804–1825",
+  "Z": "1804–1825"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "II–X",
+   "page": "fol. 5",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1823,
+   "months": "II–II",
+   "page": "fol. 12",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "V–II",
+   "page": "fol. 13",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1823,
+   "months": "V–X",
+   "page": "fol. 48",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "XI–I",
+   "page": "fol. 49",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1824,
+   "months": "II–V",
+   "page": "fol. 50",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1824,
+   "months": "VI–XI",
+   "page": "fol. 51",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1815,
+   "months": "IV–X",
+   "page": "fol. 13",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "IX–IX",
+   "page": "fol. 15",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1819,
+   "months": "II–X",
+   "page": "fol. 17",
+   "place": "Katusice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "XI–XII",
+   "page": "fol. 21",
+   "place": "Katusice",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}

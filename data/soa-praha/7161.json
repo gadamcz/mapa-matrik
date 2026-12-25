@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7161",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7161",
+ "signature": "Kováň 09",
+ "parish": "Kováň",
+ "places": [
+  "Spikaly"
+ ],
+ "records": {
+  "N": "1806–1834",
+  "O": "1807–1833",
+  "Z": "1806–1835"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1812,
+   "year_to": 1816,
+   "page": "fol. 3",
+   "place": "Spikaly",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1828,
+   "months": "II–II",
+   "page": "fol. 6",
+   "place": "Spikaly",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1829,
+   "months": "II–II",
+   "page": "fol. 7",
+   "place": "Spikaly",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1821,
+   "months": "IV–IX",
+   "page": "fol. 9",
+   "place": "Spikaly",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1825,
+   "months": "VII–V",
+   "page": "fol. 11",
+   "place": "Spikaly",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
+  }
+ ]
+}
