@@ -19,11 +19,26 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 100,
+   "type": "O",
+   "year": 1748,
+   "months": "X",
+   "by": "gadamcz"
+  },
+  {
    "scan": 144,
    "type": "O",
    "year": 1753,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1762,
+   "months": "VI–VII",
+   "page": "425",
+   "by": "gadamcz"
   },
   {
    "scan": 218,
@@ -60,11 +75,27 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 286,
+   "type": "O",
+   "year": 1779,
+   "months": "X",
+   "by": "gadamcz"
+  },
+  {
    "scan": 288,
    "type": "O",
    "year": 1779,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 296,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "XI–I",
+   "page": "511",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -75,6 +106,10 @@
   {
    "by": "schranka",
    "date": "2026-12-24"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

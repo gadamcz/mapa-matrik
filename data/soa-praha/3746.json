@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 255,
+   "type": "N",
+   "year": 1819,
+   "months": "III",
+   "by": "gadamcz"
+  },
+  {
    "scan": 327,
    "type": "N",
    "year": 1823,
@@ -36,6 +43,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

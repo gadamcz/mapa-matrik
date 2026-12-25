@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1814,
+   "page": "fol. 8–9",
+   "by": "gadamcz"
+  },
+  {
    "scan": 74,
    "type": "O",
    "year": 1815,
@@ -44,6 +52,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

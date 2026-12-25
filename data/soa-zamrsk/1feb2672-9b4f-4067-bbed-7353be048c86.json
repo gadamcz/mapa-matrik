@@ -12,6 +12,14 @@
  "scans": 150,
  "points": [
   {
+   "scan": 43,
+   "type": "Z",
+   "year": 1766,
+   "months": "IV",
+   "page": "fol. 423v",
+   "by": "gadamcz"
+  },
+  {
    "scan": 84,
    "type": "Z",
    "year": 1772,
@@ -23,6 +31,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

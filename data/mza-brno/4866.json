@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 22,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1846,
+   "place": "Ublo",
+   "by": "gadamcz"
+  },
+  {
    "scan": 23,
    "type": "O",
    "year": 1847,
@@ -52,16 +60,16 @@
   {
    "scan": 33,
    "type": "O",
-   "year": 1846,
-   "year_to": 1850,
-   "place": "Pozděchov",
-   "by": "FiikCz"
+   "year": 1849,
+   "by": "matriky-index"
   },
   {
    "scan": 33,
    "type": "O",
-   "year": 1849,
-   "by": "matriky-index"
+   "year": 1846,
+   "year_to": 1850,
+   "place": "Pozděchov",
+   "by": "FiikCz"
   },
   {
    "scan": 34,
@@ -70,6 +78,14 @@
    "year_to": 1858,
    "place": "Pozděchov",
    "by": "FiikCz"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1850,
+   "place": "Prlov",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -80,6 +96,10 @@
   {
    "by": "FiikCz",
    "date": "2026-12-01"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -12,6 +12,15 @@
  "scans": 132,
  "points": [
   {
+   "scan": 20,
+   "type": "N",
+   "year": 1826,
+   "months": "V–X",
+   "page": "33–34",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 41,
    "type": "N",
    "year": 1819,
@@ -30,6 +39,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

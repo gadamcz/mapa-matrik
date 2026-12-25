@@ -11,16 +11,61 @@
  },
  "points": [
   {
+   "scan": 140,
+   "type": "N",
+   "year": 1828,
+   "year_to": 1829,
+   "months": "XII–I",
+   "page": "138",
+   "by": "gadamcz"
+  },
+  {
    "scan": 153,
    "type": "N",
    "year": 1830,
    "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1831,
+   "months": "X",
+   "page": "156",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1832,
+   "months": "I",
+   "page": "158",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1836,
+   "year_to": 1837,
+   "months": "XII–I",
+   "page": "fol. 194",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 274,
+   "type": "N",
+   "year": 1841,
+   "page": "fol. 245",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

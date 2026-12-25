@@ -20,6 +20,33 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 29,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1719,
+   "months": "X–II",
+   "page": "52–53",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "months": "II–VI",
+   "page": "54–55",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "VII–I",
+   "page": "56–57",
+   "by": "gadamcz"
+  },
+  {
    "scan": 180,
    "type": "O",
    "year": 1759,
@@ -667,6 +694,42 @@
    "year": 1780,
    "months": "I–IV",
    "by": "ochaloup"
+  },
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "IX–I",
+   "page": "546–547",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "XII–V",
+   "page": "554–555",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XI–V",
+   "page": "558–559",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 309,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1788,
+   "page": "585",
+   "place": "Bukovina",
+   "by": "gadamcz"
   }
  ],
  "notes": [
@@ -678,6 +741,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-23"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

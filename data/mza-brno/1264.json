@@ -27,12 +27,25 @@
    "type": "O",
    "year": 1806,
    "by": "schranka"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1800,
+   "page": "16–17",
+   "place": "Lhota",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

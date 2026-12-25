@@ -11,6 +11,29 @@
  },
  "points": [
   {
+   "scan": 95,
+   "type": "N",
+   "year": 1799,
+   "months": "IV–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "XII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "I–III",
+   "by": "gadamcz"
+  },
+  {
    "scan": 144,
    "type": "N",
    "year": 1795,
@@ -38,6 +61,10 @@
  "sources": [
   {
    "by": "schranka",
+   "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
    "date": "2026-12-25"
   }
  ]

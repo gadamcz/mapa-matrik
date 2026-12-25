@@ -110,6 +110,70 @@
    "by": "pe-pan"
   },
   {
+   "scan": 154,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1737,
+   "months": "X–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "V–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "V–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1747,
+   "months": "IX–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "I–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1750,
+   "months": "IX–II",
+   "by": "gadamcz"
+  },
+  {
    "scan": 169,
    "type": "Z",
    "year": 1755,
@@ -128,6 +192,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

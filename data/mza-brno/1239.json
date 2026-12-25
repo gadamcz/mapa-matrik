@@ -11,6 +11,99 @@
  },
  "points": [
   {
+   "scan": 43,
+   "type": "N",
+   "year": 1727,
+   "months": "VI–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1727,
+   "months": "IX–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1728,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1728,
+   "months": "IV–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1728,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1728,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XII–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1729,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1729,
+   "months": "VI–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1729,
+   "months": "VIII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1729,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "XII–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1730,
+   "months": "III–V",
+   "by": "gadamcz"
+  },
+  {
    "scan": 122,
    "type": "N",
    "year": 1744,
@@ -29,6 +122,61 @@
    "type": "N",
    "year": 1762,
    "by": "schranka"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "VII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 327,
+   "type": "O",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "IX–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 332,
+   "type": "O",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "X–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 335,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "IX–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 336,
+   "type": "O",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "II–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 337,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "XI–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 340,
+   "type": "O",
+   "year": 1768,
+   "months": "II–XI",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -39,6 +187,10 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ],
  "notes": [

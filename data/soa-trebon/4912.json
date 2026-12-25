@@ -18,12 +18,97 @@
    "year": 1779,
    "year_to": 1784,
    "by": "pe-pan"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XI–II",
+   "page": "8–9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "XI–V",
+   "page": "14–15",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XI–II",
+   "page": "18–19",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "XI–IV",
+   "page": "32–33",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "X–V",
+   "page": "36–37",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "V–II",
+   "page": "38–39",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "XI–V",
+   "page": "42",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 129,
+   "type": "O",
+   "year": 1777,
+   "year_to": 1778,
+   "months": "V–II",
+   "page": "43–45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XI–VII",
+   "page": "50–51",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }

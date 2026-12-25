@@ -11,6 +11,31 @@
  },
  "points": [
   {
+   "scan": 23,
+   "type": "O",
+   "year": 1793,
+   "months": "I–IX",
+   "page": "fol. 19",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "XI–VIII",
+   "page": "fol. 41",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1807,
+   "months": "VI–X",
+   "page": "54",
+   "by": "gadamcz"
+  },
+  {
    "scan": 84,
    "type": "O",
    "year": 1822,
@@ -21,6 +46,10 @@
   {
    "by": "schranka",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-25"
   }
  ]
 }
