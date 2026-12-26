@@ -138,12 +138,64 @@
    "page": "27",
    "place": "Rožmitál pod Třemšínem",
    "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "XII–VII",
+   "page": "99",
+   "place": "Sedlice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1793,
+   "months": "XII–VII",
+   "page": "101",
+   "place": "Sedlice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "XII–II",
+   "page": "147",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1793,
+   "months": "III–IX",
+   "page": "148",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1788,
+   "months": "I–XI",
+   "page": "153",
+   "place": "Staré Hutě",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

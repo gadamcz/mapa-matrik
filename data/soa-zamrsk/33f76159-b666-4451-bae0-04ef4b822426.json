@@ -19,6 +19,22 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 255,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1791,
+   "months": "IV–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 285,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1792,
+   "months": "IV–XI",
+   "by": "gadamcz"
+  },
+  {
    "scan": 336,
    "type": "N",
    "year": 1796,
@@ -37,6 +53,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

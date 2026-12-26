@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-59",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-59",
+ "signature": "Domažlice 59",
+ "parish": "Domažlice",
+ "places": [
+  "Domažlice"
+ ],
+ "records": {
+  "iN": "1674–1730"
+ },
+ "scans": 174,
+ "points": [
+  {
+   "scan": 72,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
+  }
+ ]
+}

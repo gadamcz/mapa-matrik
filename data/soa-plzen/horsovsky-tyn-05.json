@@ -201,6 +201,33 @@
    "by": "gadamcz"
   },
   {
+   "scan": 107,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1720,
+   "months": "XI–XI",
+   "page": "264–265",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1723,
+   "months": "XI–XI",
+   "page": "266–267",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1723,
+   "year_to": 1725,
+   "months": "XI–XI",
+   "page": "268–269",
+   "by": "gadamcz"
+  },
+  {
    "scan": 140,
    "type": "Z",
    "year": 1727,
@@ -267,6 +294,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

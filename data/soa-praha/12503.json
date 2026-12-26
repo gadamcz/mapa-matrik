@@ -15,12 +15,54 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 100,
+   "type": "Z",
+   "year": 1770,
+   "months": "IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1770,
+   "months": "X–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1771,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
    "scan": 110,
    "type": "Z",
    "year": 1771,
    "months": "VIII",
    "page": "214",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1771,
+   "months": "VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1771,
+   "months": "IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1771,
+   "months": "XI",
+   "by": "gadamcz"
   },
   {
    "scan": 132,
@@ -85,6 +127,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

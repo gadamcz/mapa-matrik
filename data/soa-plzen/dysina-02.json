@@ -2180,6 +2180,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 258,
+   "type": "Z",
+   "year": 1725,
+   "months": "I",
+   "by": "gadamcz"
+  },
+  {
    "scan": 259,
    "type": "Z",
    "year": 1725,
@@ -2950,6 +2957,14 @@
    "by": "ochaloup"
   },
   {
+   "scan": 343,
+   "type": "Z",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "IX–I",
+   "by": "gadamcz"
+  },
+  {
    "scan": 344,
    "type": "Z",
    "year": 1752,
@@ -3358,6 +3373,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-24"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

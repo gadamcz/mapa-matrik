@@ -20,6 +20,24 @@
    "by": "gadamcz"
   },
   {
+   "scan": 157,
+   "type": "N",
+   "year": 1777,
+   "year_to": 1779,
+   "months": "XI–V",
+   "place": "Nevolice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1781,
+   "months": "VIII–XI",
+   "place": "Nevolice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 163,
    "type": "N",
    "year": 1774,
@@ -139,6 +157,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

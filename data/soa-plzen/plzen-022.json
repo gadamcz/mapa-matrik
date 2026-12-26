@@ -11,6 +11,73 @@
  },
  "points": [
   {
+   "scan": 34,
+   "type": "O",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "XI–III",
+   "page": "263–264",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1697,
+   "months": "III–VI",
+   "page": "265–266",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1697,
+   "months": "VII–X",
+   "page": "267–268",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1697,
+   "months": "X–XI",
+   "page": "269–270",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1697,
+   "year_to": 1698,
+   "months": "XI–I",
+   "page": "271–272",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1698,
+   "months": "II–VII",
+   "page": "273–274",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1698,
+   "months": "IX–XI",
+   "page": "275–276",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1698,
+   "year_to": 1699,
+   "months": "XI–I",
+   "page": "277–278",
+   "by": "gadamcz"
+  },
+  {
    "scan": 65,
    "type": "O",
    "year": 1703,
@@ -31,6 +98,10 @@
   },
   {
    "by": "proseo",
+   "date": "2026-12-26"
+  },
+  {
+   "by": "gadamcz",
    "date": "2026-12-26"
   }
  ],

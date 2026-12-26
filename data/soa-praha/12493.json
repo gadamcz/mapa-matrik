@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "O",
+   "year": 1810,
+   "months": "I–VII",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
    "scan": 14,
    "type": "O",
    "year": 1810,
@@ -19,12 +27,121 @@
    "page": "22–23",
    "place": "Rožmitál pod Třemšínem",
    "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "II–IX",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "XI–VII",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1816,
+   "months": "X–II",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1816,
+   "months": "V–IX",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "I–IV",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1818,
+   "months": "IV–V",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1818,
+   "months": "VI–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1818,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1798,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1817,
+   "months": "II–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "XI–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1810,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "II–XI",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-021",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-021",
+ "signature": "Plzeň 021",
+ "parish": "Plzeň – sv. Bartoloměj",
+ "records": {
+  "O": "1665–1678"
+ },
+ "scans": 105,
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1665,
+   "months": "I–X",
+   "page": "76–77",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1665,
+   "year_to": 1666,
+   "months": "X–II",
+   "page": "78–79",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1666,
+   "months": "III–XI",
+   "page": "80–81",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1666,
+   "year_to": 1667,
+   "months": "XI–V",
+   "page": "82–83",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1667,
+   "months": "V–X",
+   "page": "84–85",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1667,
+   "months": "X–XI",
+   "page": "86–87",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1668,
+   "months": "I–XI",
+   "page": "88–89",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1668,
+   "year_to": 1669,
+   "months": "XI–VI",
+   "page": "90–91",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1669,
+   "months": "VI–XI",
+   "page": "92–93",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1669,
+   "year_to": 1670,
+   "months": "XI–II",
+   "page": "94–95",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1670,
+   "months": "XI",
+   "page": "96–97",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1670,
+   "year_to": 1671,
+   "months": "XI–IV",
+   "page": "98–99",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1671,
+   "months": "V–XI",
+   "page": "100–101",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1672,
+   "months": "I–VII",
+   "page": "102–103",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1672,
+   "year_to": 1673,
+   "months": "VII–I",
+   "page": "104–105",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1673,
+   "months": "I–XI",
+   "page": "106–107",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1673,
+   "year_to": 1674,
+   "months": "XI–I",
+   "page": "108–109",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1674,
+   "months": "II–VI",
+   "page": "110–111",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1674,
+   "months": "VII–XI",
+   "page": "112–113",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1675,
+   "months": "I–VII",
+   "page": "114–115",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1675,
+   "months": "VIII–XI",
+   "page": "116–117",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1676,
+   "months": "I–IX",
+   "page": "118–119",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "IX–II",
+   "page": "120–121",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1677,
+   "months": "II–VII",
+   "page": "122–123",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1677,
+   "months": "IX–XI",
+   "page": "124–125",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1677,
+   "year_to": 1678,
+   "months": "XI–II",
+   "page": "126–127",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
+  }
+ ]
+}

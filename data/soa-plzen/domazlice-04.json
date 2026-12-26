@@ -41,6 +41,30 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 78,
+   "type": "N",
+   "year": 1696,
+   "months": "XI–XII",
+   "place": "Domažlice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1699,
+   "months": "IV–VI",
+   "place": "Domažlice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1701,
+   "months": "IV–V",
+   "place": "Domažlice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 210,
    "type": "N",
    "year": 1719,
@@ -221,6 +245,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

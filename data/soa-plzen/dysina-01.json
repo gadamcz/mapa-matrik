@@ -1283,6 +1283,13 @@
    "by": "ochaloup"
   },
   {
+   "scan": 135,
+   "type": "O",
+   "year": 1696,
+   "year_to": 1697,
+   "by": "gadamcz"
+  },
+  {
    "scan": 136,
    "type": "N",
    "year": 1698,
@@ -1302,6 +1309,14 @@
    "year": 1698,
    "months": "IV–XI",
    "by": "ochaloup"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1697,
+   "year_to": 1698,
+   "months": "XI–XI",
+   "by": "gadamcz"
   },
   {
    "scan": 137,
@@ -2459,6 +2474,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

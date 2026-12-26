@@ -12,6 +12,15 @@
  "scans": 105,
  "points": [
   {
+   "scan": 59,
+   "type": "O",
+   "year": 1779,
+   "year_to": 1783,
+   "page": "94–95",
+   "place": "Nevolice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 61,
    "type": "O",
    "year": 1773,
@@ -26,6 +35,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }

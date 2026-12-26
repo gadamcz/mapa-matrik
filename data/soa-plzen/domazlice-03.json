@@ -20,12 +20,214 @@
    "page": "48–49",
    "place": "Pasečnice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1744,
+   "page": "60–61",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1706,
+   "months": "I–X",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1707,
+   "year_to": 1708,
+   "months": "VI–II",
+   "page": "332–333",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1708,
+   "page": "334–335",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1709,
+   "months": "VIII–XI",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1710,
+   "months": "I–IX",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1710,
+   "year_to": 1711,
+   "months": "IX–V",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1712,
+   "months": "IV–I",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1712,
+   "months": "I–XI",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1713,
+   "months": "II–XII",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1714,
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1715,
+   "months": "I–IX",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "IX–X",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1716,
+   "year_to": 1719,
+   "months": "XI–II",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1719,
+   "year_to": 1721,
+   "months": "III–VIII",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1721,
+   "year_to": 1723,
+   "months": "VIII–XII",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1725,
+   "months": "XII–IX",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1728,
+   "months": "XI–II",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1741,
+   "months": "IV–IV",
+   "page": "370–371",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1746,
+   "months": "VI–V",
+   "page": "374–375",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1746,
+   "months": "VI–XII",
+   "page": "376–377",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 385,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1725,
+   "page": "729–730",
+   "place": "Stráž",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 389,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1746,
+   "page": "737–738",
+   "place": "Stráž",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-26"
   }
  ]
 }
