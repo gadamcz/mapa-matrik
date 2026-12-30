@@ -31,6 +31,38 @@
  "scans": 154,
  "points": [
   {
+   "scan": 23,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1724,
+   "months": "IV–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "VIII–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "XI–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "VI–V",
+   "by": "gadamcz"
+  },
+  {
    "scan": 28,
    "type": "N",
    "year": 1728,
@@ -303,6 +335,22 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 57,
+   "type": "N",
+   "year": 1699,
+   "year_to": 1701,
+   "months": "IX–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1701,
+   "year_to": 1703,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
    "scan": 76,
    "type": "N",
    "year": 1699,
@@ -421,6 +469,14 @@
    "page": "200–201",
    "place": "Milavče",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1718,
+   "year_to": 1735,
+   "months": "IX–II",
+   "by": "gadamcz"
   },
   {
    "scan": 101,
@@ -806,6 +862,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -12,11 +12,27 @@
  "scans": 308,
  "points": [
   {
+   "scan": 15,
+   "type": "O",
+   "year": 1736,
+   "months": "I",
+   "page": "234",
+   "by": "gadamcz"
+  },
+  {
    "scan": 29,
    "type": "O",
    "year": 1738,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1739,
+   "months": "IX–X",
+   "page": "259",
+   "by": "gadamcz"
   },
   {
    "scan": 100,
@@ -487,6 +503,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 227,
+   "type": "O",
+   "year": 1767,
+   "page": "445",
+   "by": "gadamcz"
+  },
+  {
    "scan": 235,
    "type": "O",
    "year": 1769,
@@ -508,10 +531,50 @@
    "by": "gadamcz"
   },
   {
+   "scan": 266,
+   "type": "O",
+   "year": 1775,
+   "months": "I",
+   "page": "481",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1775,
+   "months": "II–V",
+   "page": "482",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 268,
+   "type": "O",
+   "year": 1775,
+   "months": "V–IX",
+   "page": "483",
+   "by": "gadamcz"
+  },
+  {
    "scan": 269,
    "type": "O",
    "year": 1775,
    "months": "X–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1776,
+   "months": "I",
+   "page": "485",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 271,
+   "type": "O",
+   "year": 1776,
+   "months": "I–II",
+   "page": "486",
    "by": "gadamcz"
   },
   {
@@ -520,6 +583,39 @@
    "year": 1776,
    "months": "V",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 273,
+   "type": "O",
+   "year": 1776,
+   "months": "VI–VIII",
+   "page": "488",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 274,
+   "type": "O",
+   "year": 1776,
+   "months": "X",
+   "page": "489",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 275,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "XI–I",
+   "page": "490",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 276,
+   "type": "O",
+   "year": 1777,
+   "months": "I–II",
+   "page": "491",
+   "by": "gadamcz"
   },
   {
    "scan": 277,
@@ -754,6 +850,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

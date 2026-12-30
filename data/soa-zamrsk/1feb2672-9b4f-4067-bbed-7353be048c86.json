@@ -12,6 +12,13 @@
  "scans": 150,
  "points": [
   {
+   "scan": 10,
+   "type": "Z",
+   "year": 1759,
+   "months": "VI–XI",
+   "by": "gadamcz"
+  },
+  {
    "scan": 33,
    "type": "Z",
    "year": 1763,
@@ -38,6 +45,14 @@
    "by": "schranka"
   },
   {
+   "scan": 60,
+   "type": "Z",
+   "year": 1770,
+   "months": "IV–VII",
+   "page": "447",
+   "by": "gadamcz"
+  },
+  {
    "scan": 84,
    "type": "Z",
    "year": 1772,
@@ -45,10 +60,25 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 90,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII–VIII",
+   "page": "471",
+   "by": "gadamcz"
+  },
+  {
    "scan": 113,
    "type": "Z",
    "year": 1776,
    "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1778,
+   "page": "501",
+   "by": "gadamcz"
   },
   {
    "scan": 130,
@@ -75,6 +105,10 @@
   {
    "by": "schranka",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

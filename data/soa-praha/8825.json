@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8825",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8825",
+ "signature": "Mnichovo Hradiště 14",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "iN": "1684–1803"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "iN",
+   "year": 1765,
+   "year_to": 1769,
+   "letters": "M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "iN",
+   "letters": "M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 99,
+   "type": "iN",
+   "letters": "M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "year": 1683,
+   "year_to": 1693,
+   "letters": "N",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "iN",
+   "year": 1694,
+   "year_to": 1719,
+   "letters": "N",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 140,
+   "type": "iN",
+   "year": 1709,
+   "year_to": 1727,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

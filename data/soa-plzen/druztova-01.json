@@ -8,7 +8,7 @@
  "parish": "Druztová",
  "records": {
   "O": "1722",
-  "N": "1703–1709",
+  "N": "1703–1721",
   "Z": "1719–1730"
  },
  "points": [
@@ -24,6 +24,24 @@
    "type": "N",
    "year": 1706,
    "months": "II–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1706,
+   "year_to": 1707,
+   "months": "XI–VI",
+   "page": "16–17",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1707,
+   "year_to": 1708,
+   "months": "VII–II",
+   "page": "18–19",
    "by": "gadamcz"
   },
   {
@@ -85,6 +103,15 @@
    "year": 1719,
    "year_to": 1720,
    "months": "XI–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "VIII–III",
+   "page": "52–53",
    "by": "gadamcz"
   },
   {
@@ -253,6 +280,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ],
  "notes": [
