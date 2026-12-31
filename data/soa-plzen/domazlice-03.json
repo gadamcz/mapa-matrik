@@ -238,6 +238,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 380,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1710,
+   "by": "gadamcz"
+  },
+  {
    "scan": 384,
    "type": "N",
    "year": 1715,
@@ -277,6 +284,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-30"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }
